@@ -79,6 +79,7 @@ protected:
 	bool bIsShooting = false;
 
 	/** If true, this character has already died */
+    UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category ="Damage")
 	bool bIsDead = false;
 
 	/** Deferred destruction on death timer */
